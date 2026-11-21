@@ -1,0 +1,22 @@
+figure,panel,series,box_lo,box_hi,whisker_lo,whisker_hi
+Figure 9,Maturity Macro-F1,w/o visual masked modeling,0.881161,0.891574,0.869780,0.901213
+Figure 9,Maturity Macro-F1,w/o sensor temporal masking,0.885271,0.896799,0.877363,0.911670
+Figure 9,Maturity Macro-F1,w/o cross-modal contrastive learning,0.897882,0.907147,0.887896,0.910457
+Figure 9,Maturity Macro-F1,w/o multimodal fusion,0.867793,0.881149,0.853124,0.888646
+Figure 9,Maturity Macro-F1,w/o growth-stage embedding,0.903953,0.910687,0.896292,0.919823
+Figure 9,Maturity Macro-F1,w/o multitask learning,0.910102,0.915617,0.903651,0.922143
+Figure 9,Maturity Macro-F1,Full model,0.914440,0.925465,0.910145,0.936333
+Figure 9,Harvest Acc.,w/o visual masked modeling,0.848425,0.861344,0.838318,0.876524
+Figure 9,Harvest Acc.,w/o sensor temporal masking,0.858131,0.870612,0.852253,0.889202
+Figure 9,Harvest Acc.,w/o cross-modal contrastive learning,0.862362,0.875073,0.855852,0.879564
+Figure 9,Harvest Acc.,w/o multimodal fusion,0.839923,0.852693,0.826468,0.856627
+Figure 9,Harvest Acc.,w/o growth-stage embedding,0.872528,0.885131,0.860774,0.899832
+Figure 9,Harvest Acc.,w/o multitask learning,0.877331,0.892788,0.868806,0.905222
+Figure 9,Harvest Acc.,Full model,0.889062,0.898183,0.885513,0.910059
+Figure 9,Fiber R2,w/o visual masked modeling,0.833727,0.853197,0.810767,0.876129
+Figure 9,Fiber R2,w/o sensor temporal masking,0.847909,0.862458,0.838565,0.870582
+Figure 9,Fiber R2,w/o cross-modal contrastive learning,0.852026,0.870752,0.845001,0.891293
+Figure 9,Fiber R2,w/o multimodal fusion,0.808345,0.825148,0.796383,0.846081
+Figure 9,Fiber R2,w/o growth-stage embedding,0.870752,0.883517,0.859684,0.901657
+Figure 9,Fiber R2,w/o multitask learning,0.865090,0.890107,0.846265,0.902266
+Figure 9,Fiber R2,Full model,0.883360,0.897498,0.871867,0.909614

@@ -1,0 +1,11 @@
+Method,Modality,Mat. Acc.,Mat. Macro-F1,Harv. Acc.,Fiber RMSE,Fiber R2
+Random Forest,Handcrafted + Sensor,0.781±0.010,0.754±0.012,0.736±0.014,1.284±0.035,0.681±0.018
+XGBoost,Handcrafted + Sensor,0.806±0.009,0.779±0.011,0.758±0.013,1.196±0.032,0.714±0.017
+ResNet50,Image,0.842±0.008,0.818±0.010,0.793±0.012,1.142±0.030,0.738±0.016
+Swin Transformer,Image,0.867±0.009,0.846±0.010,0.819±0.011,1.081±0.028,0.761±0.015
+GRU,Sensor,0.798±0.011,0.771±0.012,0.766±0.013,1.105±0.031,0.752±0.016
+Temporal Transformer,Sensor,0.824±0.010,0.801±0.011,0.789±0.012,1.047±0.029,0.779±0.015
+Early Fusion,Image + Sensor,0.879±0.008,0.858±0.009,0.836±0.010,0.962±0.026,0.814±0.014
+Cross-Attention Fusion,Image + Sensor,0.901±0.008,0.884±0.009,0.861±0.010,0.894±0.027,0.842±0.013
+Proposed Method,Image + Sensor,0.934±0.006,0.921±0.007,0.897±0.008,0.758±0.024,0.891±0.012
+p-value (Proposed Method vs Cross-Attention Fusion),,0.002,0.003,0.004,0.001,0.002

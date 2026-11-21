@@ -1,0 +1,9 @@
+Variant,V-SSL,S-Mask,C-Fusion,Mat. Macro-F1,Harv. Acc.,Fiber R2
+w/o visual masked modeling,×,✓,✓,0.887±0.009,0.856±0.011,0.842±0.016
+w/o sensor temporal masking,✓,×,✓,0.895±0.009,0.862±0.010,0.851±0.015
+w/o cross-modal contrastive learning,✓,✓,×,0.902±0.008,0.871±0.010,0.862±0.014
+w/o multimodal fusion,✓,✓,×,0.873±0.010,0.843±0.012,0.821±0.017
+w/o growth-stage embedding,✓,✓,✓,0.908±0.008,0.879±0.009,0.871±0.014
+w/o multitask learning,✓,✓,✓,0.913±0.008,0.884±0.010,0.876±0.014
+Full model,✓,✓,✓,0.921±0.007,0.897±0.008,0.891±0.012
+p-value (Full model vs. strongest ablated variant),,,,0.018,0.012,0.009
